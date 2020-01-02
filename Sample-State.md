@@ -5,29 +5,54 @@
       id: 1,
       name: "bitcoin",
       symbol: "BTC",
-      logo: "/cryptos/btc.png"
+      logo: "/cryptos/btc.png",
+      chart: "/somesite/api/btc"
     },
     2: {
       id: 2,
       name: "ethereum",
       symbol: "ETH",
-      logo: "/cryptos/eth.png"
+      logo: "/cryptos/eth.png",
+      chart: "/somesite/api/eth"
     },
   },
   wallets: {
     1: {
-       type: "BTC",
+       currency: "BTC",
        amount: 3.45321023
      },
     2: {
+       currency: "ETH",
+       amount: 30.45321023
+    },
+    3: {
+       currency: "USD",
+       amount: 300.45321023
+    },
+  },
+  recentActivity: {
+    1: {
+       date: "2019-09-01",
+       txnType: "buy",
+       details: "Mastercard xxxxxx3945",
+       currency: "BTC",
+       amount: 3.45321023
+     },
+    2: {
+       date: "2019-09-19",
+       txnType: "buy",
+       details: "Mastercard xxxxxx3945",
        type: "ETH",
        amount: 30.45321023
     },
     3: {
-       type: "USD",
+       date: "2019-10-01",
+       txnType: "sell",
+       details: "Mastercard xxxxxx3945",
+       type: "LTC",
        amount: 300.45321023
     },
-  }
+  },
   ui: {loading: false},
   errors: {
     login: ["invalid credentials"],
