@@ -20,20 +20,24 @@
   },
   wallets: {
     1: {
+       id: 1,
        currency: "BTC",
        amount: 3.45321023
      },
     2: {
+       id: 2,
        currency: "ETH",
        amount: 30.45321023
     },
     3: {
+       id: 3,
        currency: "USD",
        amount: 300.45321023
     },
   },
   recentActivity: {
     1: {
+       id: 1,
        date: "2019-09-01",
        txnType: "buy",
        details: "Mastercard xxxxxx3945",
@@ -41,6 +45,7 @@
        amount: 3.45321023
      },
     2: {
+       id: 2,
        date: "2019-09-19",
        txnType: "buy",
        details: "Mastercard xxxxxx3945",
@@ -48,6 +53,7 @@
        amount: 30.45321023
     },
     3: {
+       id: 3,
        date: "2019-10-01",
        txnType: "sell",
        details: "Mastercard xxxxxx3945",
