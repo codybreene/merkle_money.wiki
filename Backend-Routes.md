@@ -6,7 +6,7 @@
 ## `users`
 * `POST /api/users`
 
-  * Creates a new user
+  * Create a new user
 
 ## `session`
 * `POST /api/session`
