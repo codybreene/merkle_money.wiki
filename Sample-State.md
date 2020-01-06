@@ -1,5 +1,5 @@
 ```js
-{
+{entities: {
   cryptocurrencies: {
     1: {
       id: 1,
@@ -60,6 +60,7 @@
        type: "LTC",
        amount: 300.45321023
     },
+   },
   },
   ui: {loading: false},
   errors: {
