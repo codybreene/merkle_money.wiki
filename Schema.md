@@ -19,7 +19,7 @@
 | `wallet_id`       | string    | not null, indexed, foreign key |
 | `amount`          | float     | not null |
 | `created_at`      | datetime  | not null |
-* `wallet_id` references `wallets`
+* foreign key `wallet_id` references table `wallets`
 * index on `wallet_id`
 
 ## `wallets`
@@ -32,7 +32,7 @@
 | `balance`         | float     | not null |
 | `created_at`      | datetime  | not null |
 | `updated_at`      | datetime  | not null |
-* `user_id` references `users`
+* foreign key `user_id` references table `users`
 * index on `user_id`
 * index on `currency`
 
@@ -46,22 +46,6 @@
 * index on `name`
 * index on `symbol`
 
-## `prices`
-
-| column name        | data type | details|
-| ---------------    |-----------| ------ |
-| `id`               | int       | not null, primary key |
-| `cryptocurrency_id`| int       | not null, indexed, foreign key |
-| `open`             | float     | not null |
-| `high`             | float     | not null |
-| `low`              | float     | not null |
-| `close`            | float     | not null |
-| `price_date`       | date      | not null |
-| `created_at`       | datetime  | not null |
-| `updated_at`       | datetime  | not null |
-* `cryptocurrency_id` references `cryptocurrencies`
-* index on `cryptocurrency_id`
-
 ## `follows`
 
 | column name         | data type | details|
@@ -70,6 +54,6 @@
 | `user_id`           | int       | not null, indexed, foreign key |
 | `cryptocurrency_id` | int       | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null |
-* `user_id` references `users`
-* `cryptocurrency_id` references `cryptocurrencies`
+* foreign key `user_id` references table `users`
+* foreign key `cryptocurrency_id` references table `cryptocurrencies`
 * index on `[:user_id, :cryptocurrency_id], unique: true`
