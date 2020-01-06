@@ -1,6 +1,4 @@
-## Merkle Money
-
-Welcome to Merkle Money!
+## Welcome to Merkle Money!
 
 ### About
 
