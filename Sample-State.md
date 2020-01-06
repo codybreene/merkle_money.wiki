@@ -5,6 +5,7 @@
       id: 1,
       name: "bitcoin",
       symbol: "BTC",
+      price: 7322.99,
       logo: "/cryptos/btc.png",
       chart: "/somesite/api/btc"
     },
@@ -12,6 +13,7 @@
       id: 2,
       name: "ethereum",
       symbol: "ETH",
+      price: 102.88
       logo: "/cryptos/eth.png",
       chart: "/somesite/api/eth"
     },
