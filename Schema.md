@@ -43,6 +43,7 @@
 | `id`              | int       | not null, primary key |
 | `name`            | string    | not null, indexed |
 | `symbol`          | string    | not null, indexed |
+| `logo_url`        | string    | not null |
 * index on `name`
 * index on `symbol`
 
