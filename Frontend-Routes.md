@@ -16,6 +16,7 @@
 
   * `PortfolioOverview`
   * `FollowingIndex`
+
     * `CurrencyDetail`
   * `AccountsIndex`
   * `TxnsIndex`
@@ -47,6 +48,7 @@
 * `/prices`
 
   * `CurrencyIndex`
+
     * `CurrencyItem`
 
 
