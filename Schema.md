@@ -16,7 +16,7 @@
 | column name       | data type | details|
 | -------------     |-----------| ------ |
 | `id`              | int       | not null, primary key |
-| `wallet_id`       | string    | not null, indexed, foreign key |
+| `wallet_id`       | int       | not null, indexed, foreign key |
 | `amount`          | float     | not null |
 | `created_at`      | datetime  | not null |
 * foreign key `wallet_id` references table `wallets`
