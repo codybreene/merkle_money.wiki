@@ -8,7 +8,7 @@ Merkle Money is a web application modeled on Coinbase.
 
 ### Live Link
 
-[link to Heroku app to go here]
+[Merkle Money (Heroku)](https://merkle-money.herokuapp.com/#/)
 
 ### Design Documents
 
